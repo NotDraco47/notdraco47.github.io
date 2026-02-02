@@ -21,9 +21,10 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      position: relative;
     }
 
-    a {
+    a.main-link {
       text-decoration: none;
       color: #fff;
       font-size: 3rem;
@@ -38,7 +39,7 @@
       transition: all 0.3s ease;
     }
 
-    a:hover {
+    a.main-link:hover {
       text-shadow:
         0 0 15px rgba(255, 255, 255, 0.9),
         0 0 30px rgba(255, 255, 255, 0.8),
@@ -47,17 +48,35 @@
 
       transform: scale(1.05);
     }
+
+    .dmca {
+      position: absolute;
+      bottom: 20px;
+      opacity: 0.6;
+    }
+
+    .dmca:hover {
+      opacity: 1;
+    }
   </style>
 </head>
 
 <body>
-  <a href="https://notdraco47.github.io/Fernet-Studios/">
+
+  <a class="main-link" href="https://notdraco47.github.io/Fernet-Studios/">
     Ir a Fernet Studios
   </a>
-</body>
-</html>
 
-<body>
-  <a href="/Fernet-Studios/">Ir a Fernet Studios</a>
+  <div class="dmca">
+    <a href="//www.dmca.com/Protection/Status.aspx?ID=9ea53de4-cbdb-4cfb-88e9-61672c8175a5"
+       title="DMCA.com Protection Status"
+       class="dmca-badge">
+      <img src="https://images.dmca.com/Badges/dmca_protected_17_120.png?ID=9ea53de4-cbdb-4cfb-88e9-61672c8175a5"
+           alt="DMCA.com Protection Status" />
+    </a>
+  </div>
+
+  <script src="https://images.dmca.com/Badges/DMCABadgeHelper.min.js"></script>
+
 </body>
 </html>
